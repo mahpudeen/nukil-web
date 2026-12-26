@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <mask id="fav-ul" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128">
+      <rect width="128" height="128" fill="#000"/>
+      <polygon points="0,0 128,0 0,128" fill="#fff"/>
+      <line x1="20" y1="108" x2="108" y2="20" stroke="#000" stroke-width="10"/>
+    </mask>
+    <mask id="fav-lr" maskUnits="userSpaceOnUse" x="0" y="0" width="128" height="128">
+      <rect width="128" height="128" fill="#000"/>
+      <polygon points="128,0 128,128 0,128" fill="#fff"/>
+      <line x1="20" y1="108" x2="108" y2="20" stroke="#000" stroke-width="10"/>
+    </mask>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#121926"/>
+  <rect x="24" y="34" width="80" height="60" rx="16" fill="none" stroke="#FF8A00" stroke-width="10" mask="url(#fav-ul)"/>
+  <rect x="24" y="34" width="80" height="60" rx="16" fill="none" stroke="#08E8F8" stroke-width="10" mask="url(#fav-lr)"/>
+  <path d="M55,48 C55,45 58,43.5 60.5,45 L83,59.5 C85.5,61 85.5,65 83,66.5 L60.5,81 C58,82.5 55,81 55,78 Z" fill="#F8FAFC"/>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <defs>
+    <!-- Diagonal split masks along x + y = 952 passing through (540, 412), matching Nukil Podcast slash direction -->
+    <mask id="frame-upper-left" maskUnits="userSpaceOnUse" x="0" y="0" width="1080" height="1080">
+      <rect x="0" y="0" width="1080" height="1080" fill="#000000"/>
+      <polygon points="0,0 952,0 0,952" fill="#FFFFFF"/>
+      <line x1="330" y1="622" x2="750" y2="202" stroke="#000000" stroke-width="28"/>
+    </mask>
+
+    <mask id="frame-lower-right" maskUnits="userSpaceOnUse" x="0" y="0" width="1080" height="1080">
+      <rect x="0" y="0" width="1080" height="1080" fill="#000000"/>
+      <polygon points="952,0 1080,0 1080,1080 0,1080 0,952" fill="#FFFFFF"/>
+      <line x1="330" y1="622" x2="750" y2="202" stroke="#000000" stroke-width="28"/>
+    </mask>
+
+    <!-- Crisp orange-to-cyan brand gradient for MEDIA sub-label -->
+    <linearGradient id="media-gradient" x1="391" y1="0" x2="689" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF8A00"/>
+      <stop offset="30%" stop-color="#FFA924"/>
+      <stop offset="50%" stop-color="#F8FAFC"/>
+      <stop offset="70%" stop-color="#30EEFF"/>
+      <stop offset="100%" stop-color="#08E8F8"/>
+    </linearGradient>
+
+    <!-- Top-left opening geometric quotation marks + beveled L-bracket -->
+    <g id="quote-bracket">
+      <!-- First opening comma quote mark -->
+      <path d="M277,264 C277,225 296,202 323,196 L323,218 C307,223 300,234 299,246 L317,246 C320,246 322,248 322,251 L322,284 C322,287 320,289 317,289 L282,289 C279,289 277,287 277,284 Z"/>
+      <!-- Second opening comma quote mark -->
+      <path d="M333,264 C333,225 352,202 379,196 L379,218 C363,223 356,234 355,246 L373,246 C376,246 378,248 378,251 L378,284 C378,287 376,289 373,289 L338,289 C335,289 333,287 333,284 Z"/>
+      <!-- Horizontal beveled top bracket bar -->
+      <polygon points="405,227 572,227 550,249 405,249"/>
+      <!-- Vertical beveled left bracket bar -->
+      <polygon points="316,315 338,315 338,426 316,448"/>
+    </g>
+  </defs>
+
+  <!-- Solid matte dark navy background matching Nukil Podcast & Nukil Gaming -->
+  <rect width="1080" height="1080" fill="#121926"/>
+
+  <!-- Emblem centered at (540, 412) -->
+  <g id="emblem">
+    <!-- Top-left opening quotes + beveled bracket (Nukil Podcast Amber-Orange) -->
+    <use href="#quote-bracket" fill="#FF8A00"/>
+
+    <!-- Bottom-right closing quotes + beveled bracket (Nukil Gaming Electric Cyan) -->
+    <g transform="rotate(180 540 412)">
+      <use href="#quote-bracket" fill="#08E8F8"/>
+    </g>
+
+    <!-- Central rounded media frame split along 45-deg diagonal -->
+    <rect x="394" y="302" width="292" height="220" rx="50" ry="50"
+          fill="none" stroke="#FF8A00" stroke-width="22" mask="url(#frame-upper-left)"/>
+    <rect x="394" y="302" width="292" height="220" rx="50" ry="50"
+          fill="none" stroke="#08E8F8" stroke-width="22" mask="url(#frame-lower-right)"/>
+
+    <!-- Clean off-white central Play symbol (optically centered slightly right) -->
+    <path d="M510,362 C510,353 520,348 528,353 L606,401 C614,406 614,418 606,423 L528,471 C520,476 510,471 510,462 Z"
+          fill="#F8FAFC"/>
+  </g>
+
+  <!-- Primary Wordmark matching sibling Nukil Podcast & Gaming hierarchy -->
+  <text x="540" y="794"
+        text-anchor="middle"
+        font-family="'Avenir Next', 'Helvetica Neue', Arial, sans-serif"
+        font-size="152"
+        font-weight="900"
+        letter-spacing="10"
+        fill="#F8FAFC">NUKIL</text>
+
+  <!-- Umbrella Sub-label uniting orange Podcast + cyan Gaming -->
+  <text x="540" y="878" dx="11"
+        text-anchor="middle"
+        font-family="'Avenir Next', 'Helvetica Neue', Arial, sans-serif"
+        font-size="58"
+        font-weight="700"
+        letter-spacing="26"
+        fill="url(#media-gradient)">MEDIA</text>
+</svg>

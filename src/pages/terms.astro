@@ -1,0 +1,66 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { SITE } from "../data/site";
+---
+
+<BaseLayout
+  title={`Syarat & Ketentuan — ${SITE.name}`}
+  description={`Syarat dan ketentuan penggunaan situs ${SITE.domain} serta layanan media digital ${SITE.name}.`}
+  canonicalPath="/terms"
+>
+  <article class="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-20">
+    <p class="text-xs font-bold tracking-widest text-[#FFB347] uppercase">Legal &middot; Terms of Service</p>
+    <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-[#F8FAFC] sm:text-4xl">
+      Syarat &amp; Ketentuan
+    </h1>
+    <p class="mt-2 text-sm text-[#94A3B8]">Terakhir diperbarui: {SITE.updatedAt}</p>
+
+    <div class="mt-10 space-y-8 text-sm leading-relaxed text-[#CBD5E1] sm:text-base">
+      <section class="rounded-2xl border border-white/10 bg-[#182235] p-6">
+        <h2 class="text-lg font-extrabold text-[#F8FAFC]">1. Penerimaan Ketentuan</h2>
+        <p class="mt-2">
+          Dengan mengakses situs <strong>{SITE.domain}</strong>, Anda menyetujui Syarat &amp; Ketentuan ini. Apabila Anda tidak menyetujui bagian mana pun dari ketentuan ini, mohon hentikan penggunaan situs.
+        </p>
+      </section>
+
+      <section class="rounded-2xl border border-white/10 bg-[#182235] p-6">
+        <h2 class="text-lg font-extrabold text-[#F8FAFC]">2. Tentang Layanan</h2>
+        <p class="mt-2">
+          {SITE.name} adalah jaringan media digital short-form yang menampilkan direktori kanal resmi, informasi kerja sama, serta prosedur atribusi dan hak cipta lintas YouTube Shorts, TikTok, Instagram Reels, dan Facebook Reels.
+        </p>
+      </section>
+
+      <section class="rounded-2xl border border-white/10 bg-[#182235] p-6">
+        <h2 class="text-lg font-extrabold text-[#F8FAFC]">3. Hak Kekayaan Intelektual &amp; Atribusi</h2>
+        <p class="mt-2">
+          Identitas visual, logo, desain situs, dan tulisan milik {SITE.name} dilindungi hak cipta. Hak cipta materi video atau audio asli yang dirujuk dalam potongan klip tetap sepenuhnya dimiliki oleh kreator atau pemegang hak masing-masing. Kami berkomitmen mencantumkan kredit sumber asli serta memproses permintaan penghapusan melalui halaman{" "}
+          <a href="/takedown" class="font-semibold text-[#FFB347] underline">Hak Cipta &amp; Takedown</a>.
+        </p>
+      </section>
+
+      <section class="rounded-2xl border border-white/10 bg-[#182235] p-6">
+        <h2 class="text-lg font-extrabold text-[#F8FAFC]">4. Kepatuhan Platform Pihak Ketiga</h2>
+        <p class="mt-2">
+          Penggunaan kanal resmi dan integrasi API oleh {SITE.name} tunduk pada ketentuan layanan masing-masing platform, termasuk YouTube Terms of Service, TikTok Terms of Service, dan Meta Platform Terms.
+        </p>
+      </section>
+
+      <section class="rounded-2xl border border-white/10 bg-[#182235] p-6">
+        <h2 class="text-lg font-extrabold text-[#F8FAFC]">5. Perubahan &amp; Kontak</h2>
+        <p class="mt-2">
+          Kami dapat memperbarui ketentuan ini sewaktu-waktu tanpa pemberitahuan sebelumnya. Tanggal pembaruan akan dicantumkan di bagian atas halaman. Pertanyaan resmi dapat dikirim ke{" "}
+          <a href={`mailto:${SITE.email}`} class="font-semibold text-[#FFB347] underline">{SITE.email}</a>.
+        </p>
+      </section>
+
+      <section class="rounded-2xl border border-[#FF8A00]/35 bg-[#121926] p-6">
+        <h2 class="text-lg font-extrabold text-[#FFB347]">English Summary (For Platform Reviewers)</h2>
+        <p class="mt-2 text-sm text-[#CBD5E1]">
+          <strong>Last updated:</strong> {SITE.updatedAtEn}. By accessing <strong>{SITE.url}</strong>, you agree to these Terms of Service. {SITE.name} operates as an Indonesian short-form media network providing curated video highlights with creator attribution across YouTube, TikTok, Instagram, and Facebook. Original copyrights remain with their respective owners; rights holders may submit credit or removal requests via{" "}
+          <a href="/takedown" class="font-semibold text-[#FFB347] underline">/takedown</a>. All automated publishing tools operated by {SITE.name} comply with YouTube, TikTok, and Meta platform policies. Contact:{" "}
+          <a href={`mailto:${SITE.email}`} class="font-semibold text-[#FFB347] underline">{SITE.email}</a>.
+        </p>
+      </section>
+    </div>
+  </article>
+</BaseLayout>

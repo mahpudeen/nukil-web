@@ -1,0 +1,60 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { SITE } from "../data/site";
+
+const mailHref = `mailto:${SITE.email}?subject=Permintaan%20Kredit%20%2F%20Takedown%20-%20Nukil%20Media&body=Halo%20Tim%20Nukil%20Media%2C%0A%0AJenis%20permintaan%20(Update%20Kredit%20%2F%20Takedown)%3A%20%0ALink%20klip%20Nukil%3A%20%0ALink%20video%20asli%3A%20%0ANama%20kreator%20%2F%20pemilik%20hak%3A%20%0ACatatan%20tambahan%3A%20`;
+---
+
+<BaseLayout
+  title={`Hak Cipta & Permintaan Takedown — ${SITE.name}`}
+  description={`Prosedur resmi pembaruan kredit sumber atau permintaan penghapusan (takedown) klip di jaringan ${SITE.name}.`}
+  canonicalPath="/takedown"
+>
+  <article class="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-20">
+    <p class="text-xs font-bold tracking-widest text-[#3EEFFF] uppercase">Transparansi Kreator</p>
+    <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-[#F8FAFC] sm:text-4xl">
+      Hak Cipta &amp; Permintaan Takedown
+    </h1>
+    <p class="mt-3 text-base leading-relaxed text-[#CBD5E1]">
+      {SITE.name} menghormati hak cipta dan kerja keras seluruh kreator Indonesia. Jika Anda adalah kreator asli atau perwakilan resmi pemilik hak, silakan hubungi kami untuk memperbarui kredit atau menghapus klip — tanpa perlu menunggu proses laporan berbelit.
+    </p>
+
+    <div class="mt-10 space-y-6">
+      <section class="rounded-2xl border border-white/10 bg-[#182235] p-6">
+        <h2 class="text-lg font-extrabold text-[#F8FAFC]">Komitmen Kredit Sumber</h2>
+        <p class="mt-2 text-sm leading-relaxed text-[#CBD5E1] sm:text-base">
+          Setiap klip yang tayang di kanal Nukil Podcast, Nukil Gaming, maupun kanal cabang mendatang selalu mencantumkan atribusi sumber asli (<code>Sc:</code>) beserta nama atau tautan kanal kreator di deskripsi/caption.
+        </p>
+      </section>
+
+      <section class="rounded-2xl border border-white/10 bg-[#182235] p-6">
+        <h2 class="text-lg font-extrabold text-[#F8FAFC]">Informasi yang Perlu Disertakan</h2>
+        <ul class="mt-3 list-disc space-y-2 pl-5 text-sm text-[#CBD5E1] sm:text-base">
+          <li><strong>Jenis permintaan:</strong> pembaruan tautan/nama kredit atau penghapusan klip (takedown).</li>
+          <li><strong>Link klip:</strong> URL video pendek di kanal Nukil yang dimaksud (YouTube, TikTok, IG, atau FB).</li>
+          <li><strong>Link sumber asli:</strong> URL video atau kanal resmi pemilik konten.</li>
+          <li><strong>Identitas pemilik hak:</strong> nama kreator atau perwakilan manajemen untuk verifikasi singkat.</li>
+        </ul>
+      </section>
+
+      <section class="rounded-2xl border border-[#08E8F8]/40 bg-[#121926] p-6">
+        <h2 class="text-lg font-extrabold text-[#F8FAFC]">Waktu Respons</h2>
+        <p class="mt-2 text-sm leading-relaxed text-[#CBD5E1] sm:text-base">
+          Permintaan valid akan kami tindak lanjuti maksimal <strong>1&times;24 jam</strong> kerja sejak email diterima.
+        </p>
+
+        <div class="mt-6 flex flex-wrap items-center gap-4">
+          <a
+            href={mailHref}
+            class="inline-flex items-center justify-center rounded-full bg-[#08E8F8] px-6 py-3 text-sm font-extrabold text-[#0B111E] transition-colors hover:bg-[#47F0FF]"
+          >
+            Kirim Permintaan via Email
+          </a>
+          <span class="text-sm text-[#94A3B8]">
+            atau tulis ke <a href={`mailto:${SITE.email}`} class="font-semibold text-[#F8FAFC] underline">{SITE.email}</a>
+          </span>
+        </div>
+      </section>
+    </div>
+  </article>
+</BaseLayout>

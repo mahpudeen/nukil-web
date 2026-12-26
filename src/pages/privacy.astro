@@ -1,0 +1,67 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { SITE } from "../data/site";
+---
+
+<BaseLayout
+  title={`Kebijakan Privasi — ${SITE.name}`}
+  description={`Kebijakan privasi resmi ${SITE.name} untuk situs ${SITE.domain} serta integrasi API publikasi resmi YouTube, TikTok, Instagram, dan Facebook.`}
+  canonicalPath="/privacy"
+>
+  <article class="mx-auto max-w-3xl px-4 py-14 sm:px-6 sm:py-20">
+    <p class="text-xs font-bold tracking-widest text-[#08E8F8] uppercase">Legal &middot; Privacy Policy</p>
+    <h1 class="mt-2 text-3xl font-extrabold tracking-tight text-[#F8FAFC] sm:text-4xl">
+      Kebijakan Privasi
+    </h1>
+    <p class="mt-2 text-sm text-[#94A3B8]">Terakhir diperbarui: {SITE.updatedAt}</p>
+
+    <div class="mt-10 space-y-8 text-sm leading-relaxed text-[#CBD5E1] sm:text-base">
+      <section class="rounded-2xl border border-white/10 bg-[#182235] p-6">
+        <h2 class="text-lg font-extrabold text-[#F8FAFC]">1. Ruang Lingkup</h2>
+        <p class="mt-2">
+          Kebijakan Privasi ini menjelaskan bagaimana <strong>{SITE.name}</strong> ({SITE.domain}) mengelola informasi ketika Anda mengunjungi situs ini, menghubungi kami melalui email, atau ketika sistem internal kami terhubung ke layanan API resmi platform pihak ketiga (YouTube Data API, TikTok Content Posting API, dan Meta Graph API).
+        </p>
+      </section>
+
+      <section class="rounded-2xl border border-white/10 bg-[#182235] p-6">
+        <h2 class="text-lg font-extrabold text-[#F8FAFC]">2. Data yang Dikumpulkan</h2>
+        <ul class="mt-2 list-disc space-y-2 pl-5">
+          <li>
+            <strong>Pengunjung situs web:</strong> Kami tidak mewajibkan pendaftaran akun, tidak menyimpan cookie pelacakan iklan, dan tidak menjual data pribadi pengunjung.
+          </li>
+          <li>
+            <strong>Korespondensi email:</strong> Apabila Anda mengirim email ke{" "}
+            <a href={`mailto:${SITE.email}`} class="font-semibold text-[#3EEFFF] underline">{SITE.email}</a>,
+            nama, alamat email, dan isi pesan hanya dipakai untuk membalas pertanyaan, kolaborasi, atau permintaan hak cipta.
+          </li>
+          <li>
+            <strong>Token OAuth &amp; Integrasi API:</strong> Token otorisasi yang diberikan melalui OAuth resmi platform (Google/YouTube, TikTok, dan Meta/Facebook/Instagram) hanya digunakan oleh operator {SITE.name} untuk mengunggah, menjadwalkan, dan mengelola konten pada kanal resmi milik {SITE.name}. Kami tidak mengumpulkan atau menyimpan data pribadi penonton maupun pihak ketiga.
+          </li>
+        </ul>
+      </section>
+
+      <section class="rounded-2xl border border-white/10 bg-[#182235] p-6">
+        <h2 class="text-lg font-extrabold text-[#F8FAFC]">3. Layanan &amp; Tautan Pihak Ketiga</h2>
+        <p class="mt-2">
+          Situs ini memuat tautan menuju platform pihak ketiga seperti YouTube, TikTok, Instagram, dan Facebook. Aktivitas Anda di masing-masing platform tunduk pada kebijakan privasi penyedia platform tersebut.
+        </p>
+      </section>
+
+      <section class="rounded-2xl border border-white/10 bg-[#182235] p-6">
+        <h2 class="text-lg font-extrabold text-[#F8FAFC]">4. Keamanan &amp; Penghapusan Data</h2>
+        <p class="mt-2">
+          Kredensial dan token API disimpan secara terbatas pada server yang dikendalikan operator {SITE.name} dan tidak pernah dibagikan atau diperjualbelikan. Anda dapat meminta penghapusan korespondensi email atau informasi terkait kapan saja dengan menghubungi{" "}
+          <a href={`mailto:${SITE.email}`} class="font-semibold text-[#3EEFFF] underline">{SITE.email}</a>.
+        </p>
+      </section>
+
+      <section class="rounded-2xl border border-[#08E8F8]/35 bg-[#121926] p-6">
+        <h2 class="text-lg font-extrabold text-[#3EEFFF]">English Summary (For Platform Reviewers)</h2>
+        <p class="mt-2 text-sm text-[#CBD5E1]">
+          <strong>Last updated:</strong> {SITE.updatedAtEn}. <strong>{SITE.name}</strong> ({SITE.url}) is an informational landing page for our Indonesian short-form media network. We do not collect user accounts, run advertising trackers, or sell personal data. Official OAuth API integrations (including TikTok Content Posting API, YouTube Data API v3, and Meta Graph API) are used exclusively by {SITE.name} operators to publish and schedule authorized video content to our own official channels. Access tokens are stored securely and never shared with third parties. For privacy or data deletion requests, contact{" "}
+          <a href={`mailto:${SITE.email}`} class="font-semibold text-[#3EEFFF] underline">{SITE.email}</a>.
+        </p>
+      </section>
+    </div>
+  </article>
+</BaseLayout>
